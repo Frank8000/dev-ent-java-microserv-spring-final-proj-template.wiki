@@ -14,7 +14,7 @@
 
 ### PrintAllHeirs
 
-Prints a list of all heirs of all the welthy parents in the user_info database.
+Prints a list of all heirs of all the wealthy parents in the user_info table.
 
 
 **URL**
@@ -167,4 +167,55 @@ None
 
 
 ***
+
+
+
+### AddHeir
+
+Add an heir and his/her personal information to the database.
+
+
+**URL**
+
+AddHeir
+
+
+**The request type**
+
+POST
+
+**URL Params**
+
+Required:
+
+None
+
+Optional:
+
+None
+
+**Data Params**
+
+
+  firstName, lastName, parent_id, age, asset, income, hobby, gambling: each one is a key-value pair in JSON format.
+
+
+**Success Response:**
+
+Code: 200
+
+**Error Response:**
+
+Typically SQL error messages.
+
+Code: 401 UNAUTHORIZED
+
+**Sample Call:**
+
+curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"firstName\": \"Adria\", \"lastName\": \"Frenzifuegel\", \"parent_id\": 2, \"age\": 22, \"asset\": 5000000, \"income\": 20,  \"hobby\": \"Baseball\", \"gambling\": \"Yes\"   }" "http://localhost:8080/addHeir"
+
+
+**Notes:**
+
+None
 
