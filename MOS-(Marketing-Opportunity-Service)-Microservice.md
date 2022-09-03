@@ -3,7 +3,7 @@ Welcome to the dev-ent-java-microserv-spring-final-proj-template wiki!
 
 # Introduction
 
-we obtain a database of wealthy parents, and information about their children.  The Service provides insight on opportunities to pitch products to the children, using proprietary algorithms, with relaxed ethical and privacy considerations.
+We obtain a database of wealthy parents, and information about their children.  The Service provides insight on opportunities to pitch products to the children, using proprietary algorithms, with relaxed ethical and privacy considerations.
 
 
 
